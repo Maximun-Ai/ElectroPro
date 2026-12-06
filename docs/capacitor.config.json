@@ -1,0 +1,13 @@
+{
+	"appId": "com.electropro.app",
+	"appName": "ElectroPro",
+	"webDir": "www",
+	"server": {
+		"androidScheme": "https",
+		"cleartext": false
+	},
+	"android": {
+		"allowMixedContent": false,
+		"webContentsDebuggingEnabled": false
+	}
+}

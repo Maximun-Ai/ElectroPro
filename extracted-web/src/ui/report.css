@@ -1,0 +1,25 @@
+@page { size: A4; margin: 16mm; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #182327; font: 11pt/1.45 Arial, sans-serif; }
+header { min-height: 54px; margin-bottom: 20px; padding: 0 0 12px; border-bottom: 3px solid #31585f; }
+header h1 { margin: 0 0 4px; font-size: 23pt; }
+h1, h2, h3 { color: #182327; }
+h2 { margin: 22px 0 8px; color: #244e55; font-size: 14pt; }
+h3 { margin: 18px 0 6px; font-size: 11pt; }
+small, .muted { color: #526367; }
+header p { margin: 3px 0; }
+table { width: 100%; margin: 10px 0; border-collapse: collapse; font-size: 9pt; }
+th, td { padding: 7px; border-bottom: 1px solid #d3dfe1; text-align: left; vertical-align: top; }
+th { background: #edf3f2; }
+.r { text-align: right; }
+.report-logo { max-width: 120px; max-height: 54px; object-fit: contain; float: right; }
+.status { display: inline-block; padding: 4px 8px; border: 1px solid #c5d37c; background: #f5f8e8; font-weight: bold; }
+.warning { margin: 8px 0; padding: 9px; border-left: 4px solid #d39321; background: #fff5df; }
+footer { margin-top: 30px; padding-top: 8px; border-top: 1px solid #d3dfe1; color: #526367; font-size: 9pt; }
+.no-print { margin: 0 0 14px; padding: 12px; background: #edf3f2; }
+.no-print button { padding: 8px 12px; border: 1px solid #31585f; background: #fff; color: #182327; font: inherit; cursor: pointer; }
+svg { max-width: 100%; height: auto; }
+@media print {
+  .no-print { display: none; }
+  body { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}

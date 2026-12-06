@@ -1,0 +1,16 @@
+{
+  "name": "ElectroPro · Taller técnico",
+  "short_name": "ElectroPro",
+  "description": "Proyectos eléctricos y presupuestos locales con cálculos transparentes.",
+  "lang": "es-AR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#10191c",
+  "theme_color": "#10191c",
+  "icons": [
+    { "src": "/public/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/public/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/public/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

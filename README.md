@@ -41,3 +41,8 @@ En Linux o macOS:
 ## Limitación importante
 
 Este repositorio conserva el APK entregado y los recursos que pueden recuperarse de él. No incluye el código fuente Android/Gradle original ni permite reproducir el APK byte por byte. Para mantener una licencia o redistribución concreta debe añadirse la licencia original del proyecto; no se inventa una licencia para este artefacto.
+
+
+## Palabras clave para búsqueda
+
+Android, Capacitor, PWA, ingeniería eléctrica, cálculo de circuitos, caída de tensión, planos, presupuestos, reportes y módulos web offline.
